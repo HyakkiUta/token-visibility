@@ -1,0 +1,53 @@
+{
+  "id": "kaasma-token-visibility",
+  "title": "Kaa'sma — Token Visibility",
+  "description": "Choose exactly which players can see a token. Restricted tokens stay hidden from everyone else — even with Global Vision, without Token Vision, in the combat tracker and the combat dock — while the GM and the actor's owners always see them. Replaces Conditional Visibility.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Uta"
+    },
+    {
+      "name": "Claude"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13.351",
+    "maximum": "13"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/token-visibility.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "fr",
+      "name": "Français",
+      "path": "lang/fr.json"
+    }
+  ],
+  "relationships": {
+    "recommends": [
+      {
+        "id": "lib-wrapper",
+        "type": "module",
+        "reason": "Shares Foundry's visibility functions cleanly with your other modules (works without it too)."
+      }
+    ],
+    "conflicts": [
+      {
+        "id": "conditional-visibility",
+        "type": "module",
+        "reason": "Replaced by Kaa'sma — Token Visibility. Convert its tokens first (Configure Settings), then disable it."
+      }
+    ]
+  }
+}

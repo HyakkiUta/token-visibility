@@ -1,0 +1,21 @@
+{
+  "KTV.HUD.Button": "Visibilité restreinte",
+  "KTV.HUD.Title": "Visibilité du jeton",
+  "KTV.HUD.Normal": "Normale",
+  "KTV.HUD.Restricted": "Restreinte",
+  "KTV.HUD.NormalHint": "Règles habituelles de Foundry.",
+  "KTV.HUD.RestrictedHint": "Seuls le MJ, les propriétaires et les joueurs cochés ci-dessous voient ce jeton.",
+  "KTV.HUD.Owner": "propriétaire",
+  "KTV.HUD.Offline": "hors ligne",
+  "KTV.HUD.NoPlayers": "Aucun joueur dans ce monde.",
+  "KTV.HUD.Several": "S'applique aux {count} jetons sélectionnés.",
+  "KTV.Convert.MenuName": "Conditional Visibility",
+  "KTV.Convert.MenuLabel": "Convertir ses jetons",
+  "KTV.Convert.MenuHint": "Transforme les jetons cachés avec Conditional Visibility en jetons Restreints, pour que rien ne soit révélé quand vous le désactivez.",
+  "KTV.Convert.Title": "Convertir depuis Conditional Visibility",
+  "KTV.Convert.None": "Plus aucun jeton n'utilise les réglages de Conditional Visibility.",
+  "KTV.Convert.Found": "{count} jeton(s) dans {scenes} scène(s) sont cachés à certains jetons avec Conditional Visibility. Chacun devient Restreint : un joueur continue de le voir seulement si, avec Conditional Visibility, au moins un de ses propres jetons avec vision sur cette scène pouvait le voir. Les propriétaires et le MJ le voient toujours. Rien d'autre ne change.",
+  "KTV.Convert.Button": "Convertir",
+  "KTV.Convert.Done": "Token Visibility : {count} jeton(s) converti(s).",
+  "KTV.Convert.Notice": "Token Visibility : {count} jeton(s) utilisent encore Conditional Visibility. Configurer les paramètres → Kaa'sma — Token Visibility → Convertir ses jetons."
+}

@@ -1,0 +1,21 @@
+{
+  "KTV.HUD.Button": "Restricted visibility",
+  "KTV.HUD.Title": "Token visibility",
+  "KTV.HUD.Normal": "Normal",
+  "KTV.HUD.Restricted": "Restricted",
+  "KTV.HUD.NormalHint": "Foundry's usual rules.",
+  "KTV.HUD.RestrictedHint": "Only the GM, the owners and the players ticked below can see this token.",
+  "KTV.HUD.Owner": "owner",
+  "KTV.HUD.Offline": "offline",
+  "KTV.HUD.NoPlayers": "No players in this world.",
+  "KTV.HUD.Several": "Applies to the {count} selected tokens.",
+  "KTV.Convert.MenuName": "Conditional Visibility",
+  "KTV.Convert.MenuLabel": "Convert its tokens",
+  "KTV.Convert.MenuHint": "Turns the tokens you hid with Conditional Visibility into Restricted tokens, so nothing is revealed when you disable it.",
+  "KTV.Convert.Title": "Convert from Conditional Visibility",
+  "KTV.Convert.None": "No token uses Conditional Visibility settings any more.",
+  "KTV.Convert.Found": "{count} token(s) in {scenes} scene(s) are hidden from some tokens with Conditional Visibility. Each becomes Restricted: a player keeps seeing it only if, with Conditional Visibility, at least one of their own tokens with vision on that scene could see it. Owners and the GM always see it. Nothing else changes.",
+  "KTV.Convert.Button": "Convert",
+  "KTV.Convert.Done": "Token Visibility: {count} token(s) converted.",
+  "KTV.Convert.Notice": "Token Visibility: {count} token(s) still use Conditional Visibility. Configure Settings → Kaa'sma — Token Visibility → Convert its tokens."
+}
